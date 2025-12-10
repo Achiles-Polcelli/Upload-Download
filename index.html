@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="src/Styles/style.css">
+  <title>Uploader / Downloader - Local</title>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+        <h1> Uploader / Downloader (local, sem servidor)</h1>
+        <span class="muted">Suporta: pdf, docx, json, jpg, png, txt e mais</span>
+    </header>
+
+    <div class="card uploader">
+        <label class="drop" id="drop">
+            <input id="fileInput" type="file" multiple />
+            <div>
+            <strong>Arraste e solte os arquivos aqui</strong>
+                <div class="muted">
+                    ou clique para selecionar. 
+                </div>
+                <div style="margin-top:8px">
+                 <button class="btn" id="openFiles">
+                        Selecionar arquivos
+                    </button>
+                </div>
+            </div>
+
+        </label>
+        <pre>   </pre>
+        <aside class="controls card" style="padding:12px">
+        <div class="search"><input id="search" type="text" placeholder="Buscar por nome" /></div>
+            <div style="display:flex;gap:8px;margin-bottom:8px">
+            <button class="btn" id="downloadAll">
+                Download .zip
+            </button>
+            <button id="clearAll" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+                Apagar todos
+            </button>
+            </div>
+            <div style="font-size:13px;color:var(--muted);margin-bottom:8px">
+                Arquivos salvos
+            </div>
+            <ul id="fileList" class="list"></ul>
+
+            <footer>
+                <div class="muted" id="stats">
+                    0 arquivos • 0 KB
+                </div>
+
+                <div style="font-size:12px;color:var(--muted)">
+                    Local only
+                </div>
+            </footer>
+        </aside>
+    </div>
+
+    <div><br><br></div>
+    <div class="card" style="padding:12px">
+        
+        <div>
+            Preview
+        </div>
+        <div id="previewArea" tyle="margin-top:8px;min-height:120px;border-radius:8px;padding:12px;background:rgba(255,255,255,0.01)">
+        </div>
+    </div>
+  </div>
+
+ 
+  <script src="src/JavaScript/script.js"></script>
+</body>
+</html>
